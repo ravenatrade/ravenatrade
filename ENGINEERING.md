@@ -1,6 +1,6 @@
 # Building RAVENA
 
-**Ali Shojae Zadeh · Founder and developer**  
+**[Ali Shojae Zadeh](https://github.com/alishojay) · Founder and developer**  
 [Product](https://ravena.trade) · [Public code examples](https://github.com/ravenatrade/ravena-examples)
 
 ## Running Python in a browser
