@@ -14,6 +14,6 @@ Does a lower RSI threshold improve a strategy or just leave fewer trades to eval
 
 ## Who built RAVENA?
 
-**Ali Shojae Zadeh** is the founder and independent developer of [RAVENA](https://ravena.trade). Based in Canada, he brings a background in aerospace manufacturing to his work on real-time charts, browser-based Python execution and strategy testing.
+**[Ali Shojae Zadeh](https://github.com/alishojay)** is the founder and independent developer of [RAVENA](https://ravena.trade). Based in Canada, he brings a background in aerospace manufacturing to his work on real-time charts, browser-based Python execution and strategy testing.
 
 [Read the engineering notes](./ENGINEERING.md) · [Explore the developer tools](https://ravena.trade/developers)
